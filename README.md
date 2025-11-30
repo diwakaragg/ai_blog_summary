@@ -1,5 +1,5 @@
-## 📰 ➡️ 🎙️ Blog to Podcast Agent
-This is a Streamlit-based application that allows users to convert any blog post into a podcast. The app uses OpenAI's GPT-4 model for summarization, Firecrawl for scraping blog content. Users simply input a blog URL, and the app will generate a summary based on the blog.
+## 📰 ➡️ 🎙️ Blog Summary Agent
+This is a Streamlit-based application that allows users to convert any blog post into a summary. The app uses OpenAI's GPT-4 model for summarization, Firecrawl for scraping blog content. Users simply input a blog URL, and the app will generate a summary based on the blog.
 
 ## Features
 
@@ -24,8 +24,8 @@ This is a Streamlit-based application that allows users to convert any blog post
 ### Installation
 1. Clone this repository:
    ```bash
-   git clone https://github.com/Shubhamsaboo/awesome-llm-apps
-   cd ai_agent_tutorials/ai_blog_to_podcast_agent
+   git clone https://github.com/diwakaragg/ai_blog_summary.git
+   cd ai_blog_summary
    ```
 
 2. Install the required Python packages:
@@ -40,7 +40,7 @@ This is a Streamlit-based application that allows users to convert any blog post
    ```
 
 2. In the app interface:
-    - Enter your OpenAI, ElevenLabs, and Firecrawl API keys in the sidebar.
+    - Enter your OpenAI, and Firecrawl API keys in the sidebar.
 
     - Input the blog URL you want to convert.
 
